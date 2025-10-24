@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <title>Rock Paper Scissors Game - Complete Solution</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header class="header">
+      <img src="./images/logo.svg" alt="Rock Paper Scissors" class="logo" id="logo">
+      <div class="score-box">
+        <span class="score-label">Score</span>
+        <span class="score-value" id="score">0</span>
+      </div>
+    </header>
+
+    <div class="bonus-unlock hidden" id="bonusUnlock">
+      <div class="unlock-message">
+        <h2>🎉 Bonus Unlocked!</h2>
+        <p>You've won 10 games! Lizard & Spock mode is now available!</p>
+        <button class="unlock-btn" id="unlockBtn">Play Bonus Mode</button>
+      </div>
+    </div>
+
+    <section class="game-area" id="gameArea">
+      <div class="choices original-choices" id="originalChoices">
+        <button class="choice paper" data-choice="paper">
+          <div class="choice-inner">
+            <img src="./images/icon-paper.svg" alt="Paper">
+          </div>
+        </button>
+        <button class="choice scissors" data-choice="scissors">
+          <div class="choice-inner">
+            <img src="./images/icon-scissors.svg" alt="Scissors">
+          </div>
+        </button>
+        <button class="choice rock" data-choice="rock">
+          <div class="choice-inner">
+            <img src="./images/icon-rock.svg" alt="Rock">
+          </div>
+        </button>
+      </div>
+
+      <div class="choices bonus-choices hidden" id="bonusChoices">
+        <button class="choice scissors" data-choice="scissors">
+          <div class="choice-inner">
+            <img src="./images/icon-scissors.svg" alt="Scissors">
+          </div>
+        </button>
+        <button class="choice spock" data-choice="spock">
+          <div class="choice-inner">
+            <img src="./images/icon-spock.svg" alt="Spock">
+          </div>
+        </button>
+        <button class="choice paper" data-choice="paper">
+          <div class="choice-inner">
+            <img src="./images/icon-paper.svg" alt="Paper">
+          </div>
+        </button>
+        <button class="choice lizard" data-choice="lizard">
+          <div class="choice-inner">
+            <img src="./images/icon-lizard.svg" alt="Lizard">
+          </div>
+        </button>
+        <button class="choice rock" data-choice="rock">
+          <div class="choice-inner">
+            <img src="./images/icon-rock.svg" alt="Rock">
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <section class="result-area hidden" id="resultArea">
+      <div class="picks">
+        <div class="pick">
+          <span class="pick-label">You Picked</span>
+          <div class="choice-result" id="playerChoice"></div>
+        </div>
+        <div class="result-text" id="resultText">
+          <h2 id="resultMessage"></h2>
+          <button class="play-again" id="playAgain">Play Again</button>
+        </div>
+        <div class="pick">
+          <span class="pick-label">The House Picked</span>
+          <div class="choice-result" id="houseChoice"></div>
+        </div>
+      </div>
+    </section>
+
+    <button class="rules-btn" id="rulesBtn">Rules</button>
+  </main>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Rules</h2>
+        <button class="close-btn" id="closeBtn">
+          <img src="./images/icon-close.svg" alt="Close">
+        </button>
+      </div>
+      <img src="./images/image-rules.svg" alt="Game Rules" class="rules-image" id="rulesImage">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
